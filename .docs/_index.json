@@ -1,0 +1,874 @@
+{
+ "format": "zk-index/1",
+ "generator": "zk 0.1.0",
+ "root": "z-mynstr-ai",
+ "docs_dir": ".docs",
+ "budgets": {"index_bytes": 4096, "doc_bytes": 12288, "section_bytes": 6144},
+ "count": 19,
+ "tokens_total": 28300,
+ "tags": {
+  "analise": ["z-mynstr-ai.analise-concorrente-hosannasong", "z-mynstr-ai.analise-concorrente-hosannasong-1", "z-mynstr-ai.analise-concorrente-hosannasong-2"],
+  "analiseswot": ["z-mynstr-ai.analiseswot", "z-mynstr-ai.analiseswot-1", "z-mynstr-ai.analiseswot-2", "z-mynstr-ai.analiseswot-3"],
+  "com": ["z-mynstr-ai.video-com-letra"],
+  "concorrente": ["z-mynstr-ai.analise-concorrente-hosannasong", "z-mynstr-ai.analise-concorrente-hosannasong-1", "z-mynstr-ai.analise-concorrente-hosannasong-2"],
+  "hosannasong": ["z-mynstr-ai.analise-concorrente-hosannasong", "z-mynstr-ai.analise-concorrente-hosannasong-1", "z-mynstr-ai.analise-concorrente-hosannasong-2"],
+  "letra": ["z-mynstr-ai.video-com-letra"],
+  "loja": ["z-mynstr-ai.suno-loja-micro-musicas", "z-mynstr-ai.suno-loja-micro-musicas-1", "z-mynstr-ai.suno-loja-micro-musicas-2", "z-mynstr-ai.suno-loja-micro-musicas-3"],
+  "mapa": ["z-mynstr-ai"],
+  "micro": ["z-mynstr-ai.suno-loja-micro-musicas", "z-mynstr-ai.suno-loja-micro-musicas-1", "z-mynstr-ai.suno-loja-micro-musicas-2", "z-mynstr-ai.suno-loja-micro-musicas-3"],
+  "musicas": ["z-mynstr-ai.suno-loja-micro-musicas", "z-mynstr-ai.suno-loja-micro-musicas-1", "z-mynstr-ai.suno-loja-micro-musicas-2", "z-mynstr-ai.suno-loja-micro-musicas-3"],
+  "requisitos": ["z-mynstr-ai.requisitos", "z-mynstr-ai.requisitos-1", "z-mynstr-ai.requisitos-2", "z-mynstr-ai.requisitos-3", "z-mynstr-ai.requisitos-4", "z-mynstr-ai.requisitos-5"],
+  "suno": ["z-mynstr-ai.suno-loja-micro-musicas", "z-mynstr-ai.suno-loja-micro-musicas-1", "z-mynstr-ai.suno-loja-micro-musicas-2", "z-mynstr-ai.suno-loja-micro-musicas-3"],
+  "video": ["z-mynstr-ai.video-com-letra"],
+  "z-mynstr-ai": [
+   "z-mynstr-ai",
+   "z-mynstr-ai.analise-concorrente-hosannasong",
+   "z-mynstr-ai.analise-concorrente-hosannasong-1",
+   "z-mynstr-ai.analise-concorrente-hosannasong-2",
+   "z-mynstr-ai.analiseswot",
+   "z-mynstr-ai.analiseswot-1",
+   "z-mynstr-ai.analiseswot-2",
+   "z-mynstr-ai.analiseswot-3",
+   "z-mynstr-ai.requisitos",
+   "z-mynstr-ai.requisitos-1",
+   "z-mynstr-ai.requisitos-2",
+   "z-mynstr-ai.requisitos-3",
+   "z-mynstr-ai.requisitos-4",
+   "z-mynstr-ai.requisitos-5",
+   "z-mynstr-ai.suno-loja-micro-musicas",
+   "z-mynstr-ai.suno-loja-micro-musicas-1",
+   "z-mynstr-ai.suno-loja-micro-musicas-2",
+   "z-mynstr-ai.suno-loja-micro-musicas-3",
+   "z-mynstr-ai.video-com-letra"
+  ]
+ },
+ "docs": [
+  {
+   "id": "z-mynstr-ai",
+   "path": ".docs/INDEX.md",
+   "title": "z-mynstr-ai: mapa da documentação",
+   "summary": "Raiz da documentação do z-mynstr-ai: requisitos, análise SWOT, concorrente, direitos de música e vídeo com letra. Comece aqui.",
+   "kind": "index",
+   "status": "stable",
+   "tags": [
+    "mapa",
+    "z-mynstr-ai"
+   ],
+   "parent": null,
+   "children": ["z-mynstr-ai.analise-concorrente-hosannasong", "z-mynstr-ai.analiseswot", "z-mynstr-ai.suno-loja-micro-musicas", "z-mynstr-ai.video-com-letra", "z-mynstr-ai.requisitos"],
+   "updated": "2026-12-12",
+   "bytes": 1287,
+   "tokens": 368,
+   "sections": [
+    {
+     "anchor": "contexto",
+     "title": "Contexto",
+     "level": 2,
+     "tokens": 275,
+     "summary": "Documentação do produto z-mynstr-ai (micro-músicas personalizadas). Os requisitos são a fonte principal; a análise SWOT…"
+    }
+   ]
+  },
+  {
+   "id": "z-mynstr-ai.analise-concorrente-hosannasong",
+   "path": ".docs/analise-concorrente-hosannasong.md",
+   "title": "Hosanna Song / Canção Divina — análise de concorrente",
+   "summary": "Pesquisa de 10/11/2026 (BRT).",
+   "kind": "index",
+   "status": "stable",
+   "tags": [
+    "z-mynstr-ai",
+    "analise",
+    "concorrente",
+    "hosannasong"
+   ],
+   "parent": "z-mynstr-ai",
+   "children": ["z-mynstr-ai.analise-concorrente-hosannasong-1", "z-mynstr-ai.analise-concorrente-hosannasong-2"],
+   "updated": "2026-12-11",
+   "bytes": 1459,
+   "tokens": 417,
+   "sections": [
+    {
+     "anchor": "contexto",
+     "title": "Contexto",
+     "level": 2,
+     "tokens": 157,
+     "summary": "Pesquisa de 10/11/2026 (BRT). Não é parecer jurídico nem contábil. Todos os dados vêm de páginas públicas lidas em modo…"
+    },
+    {"anchor": "partes", "title": "Partes", "level": 2, "tokens": 160, "summary": "Parte Quando ler"}
+   ]
+  },
+  {
+   "id": "z-mynstr-ai.analise-concorrente-hosannasong-1",
+   "path": ".docs/analise-concorrente-hosannasong-1.md",
+   "title": "Hosanna Song / Canção Divina — análise de concorrente (parte 1)",
+   "summary": "Parte 1 de Hosanna Song / Canção Divina — análise de concorrente: 1. Identidade e verificação de legitimidade; 2. Modelo e funil; 3. Catálogo e preços; 4. Aquisição: SEO programático, não mídia paga",
+   "kind": "reference",
+   "status": "stable",
+   "tags": [
+    "z-mynstr-ai",
+    "analise",
+    "concorrente",
+    "hosannasong"
+   ],
+   "parent": "z-mynstr-ai.analise-concorrente-hosannasong",
+   "children": [],
+   "updated": "2026-12-11",
+   "bytes": 7737,
+   "tokens": 2211,
+   "sections": [
+    {
+     "anchor": "contexto",
+     "title": "Contexto",
+     "level": 2,
+     "tokens": 103,
+     "summary": "Parte 1 de 2 de Hosanna Song / Canção Divina — análise de concorrente. Seções: 1. Identidade e verificação de legitimid…"
+    },
+    {
+     "anchor": "1-identidade-e-verificação-de-legitimidade",
+     "title": "1. Identidade e verificação de legitimidade",
+     "level": 2,
+     "tokens": 500,
+     "summary": "A checagem inicial foi motivada por suspeita de phishing. O resultado é negativo: os sinais apontam para operação legít…"
+    },
+    {"anchor": "2-modelo-e-funil", "title": "2. Modelo e funil", "level": 2, "tokens": 287, "summary": "Funil em cinco passos, sem cartão até o fim:"},
+    {"anchor": "3-catálogo-e-preços", "title": "3. Catálogo e preços", "level": 2, "tokens": 379, "summary": "Oferta Preço Inclui"},
+    {
+     "anchor": "4-aquisição-seo-programático-não-mídia-paga",
+     "title": "4. Aquisição: SEO programático, não mídia paga",
+     "level": 2,
+     "tokens": 200,
+     "summary": "A estrutura do site é uma máquina de cauda longa:"
+    },
+    {
+     "anchor": "5-termos-e-licença-onde-somos-diferentes",
+     "title": "5. Termos e licença (onde somos diferentes)",
+     "level": 2,
+     "tokens": 334,
+     "summary": "Os Termos são bem redigidos, melhores que a média do nicho, e o modelo de direitos é bem mais restritivo que o nosso:"
+    },
+    {
+     "anchor": "6-stack-técnico-inferido",
+     "title": "6. Stack técnico inferido",
+     "level": 2,
+     "tokens": 105,
+     "summary": "Next.js na Vercel, Cloudflare na borda, áudio em R2 com URLs próprias, Stripe e EBANX no checkout, Google Analytics com…"
+    },
+    {"anchor": "7-forças", "title": "7. Forças", "level": 2, "tokens": 138, "summary": "Prévia cantada grátis antes do pagamento, com letra editável: melhor redutor de atrito do nicho."}
+   ]
+  },
+  {
+   "id": "z-mynstr-ai.analise-concorrente-hosannasong-2",
+   "path": ".docs/analise-concorrente-hosannasong-2.md",
+   "title": "Hosanna Song / Canção Divina — análise de concorrente (parte 2)",
+   "summary": "Parte 2 de Hosanna Song / Canção Divina — análise de concorrente: 8. Fraquezas e riscos; 9. O que muda na nossa proposta; 10. Método e limitações; Fontes.",
+   "kind": "reference",
+   "status": "stable",
+   "tags": [
+    "z-mynstr-ai",
+    "analise",
+    "concorrente",
+    "hosannasong"
+   ],
+   "parent": "z-mynstr-ai.analise-concorrente-hosannasong",
+   "children": [],
+   "updated": "2026-12-11",
+   "bytes": 5037,
+   "tokens": 1440,
+   "sections": [
+    {
+     "anchor": "contexto",
+     "title": "Contexto",
+     "level": 2,
+     "tokens": 66,
+     "summary": "Parte 2 de 2 de Hosanna Song / Canção Divina — análise de concorrente. Seções: 8. Fraquezas e riscos; 9. O que muda na…"
+    },
+    {
+     "anchor": "8-fraquezas-e-riscos",
+     "title": "8. Fraquezas e riscos",
+     "level": 2,
+     "tokens": 383,
+     "summary": "Prova social não auditável. \"4,99/5\", \"mais de 80 mil famílias\" e depoimentos com selo \"Cliente Verificado\" vivem em pá…"
+    },
+    {
+     "anchor": "9-o-que-muda-na-nossa-proposta",
+     "title": "9. O que muda na nossa proposta",
+     "level": 2,
+     "tokens": 464,
+     "summary": "Estas são as alterações aplicadas em README, requisitos, SWOT e no documento de plataformas:"
+    },
+    {
+     "anchor": "10-método-e-limitações",
+     "title": "10. Método e limitações",
+     "level": 2,
+     "tokens": 181,
+     "summary": "Leitura somente de páginas públicas, por leitor de texto, mais consultas a RDAP (registro do domínio) e transparência d…"
+    },
+    {"anchor": "fontes", "title": "Fontes", "level": 2, "tokens": 193, "summary": "Landing, produto e preços: https://www.hosannasong.com/pt"}
+   ]
+  },
+  {
+   "id": "z-mynstr-ai.analiseswot",
+   "path": ".docs/analiseSWOT.md",
+   "title": "**SWOT e concorrência: lojinha automática de micro-músicas (Suno)**",
+   "summary": "Pesquisa de 16/10/2026 (BRT).",
+   "kind": "index",
+   "status": "stable",
+   "tags": [
+    "z-mynstr-ai",
+    "analiseswot"
+   ],
+   "parent": "z-mynstr-ai",
+   "children": ["z-mynstr-ai.analiseswot-1", "z-mynstr-ai.analiseswot-2", "z-mynstr-ai.analiseswot-3"],
+   "updated": "2026-12-11",
+   "bytes": 1263,
+   "tokens": 361,
+   "sections": [
+    {
+     "anchor": "contexto",
+     "title": "Contexto",
+     "level": 2,
+     "tokens": 102,
+     "summary": "Pesquisa de 16/10/2026 (BRT). Não é parecer jurídico. Preços em US$/€ não foram convertidos. Fontes de terceiros estão…"
+    },
+    {"anchor": "partes", "title": "Partes", "level": 2, "tokens": 165, "summary": "Parte Quando ler"}
+   ]
+  },
+  {
+   "id": "z-mynstr-ai.analiseswot-1",
+   "path": ".docs/analiseSWOT-1.md",
+   "title": "**SWOT e concorrência: lojinha automática de micro-músicas (Suno)** (parte 1)",
+   "summary": "Parte 1 de **SWOT e concorrência: lojinha automática de micro-músicas (Suno)**: **0. Achado crítico: a cota de download da Suno limita o volume**; **1. SWOT**.",
+   "kind": "reference",
+   "status": "stable",
+   "tags": [
+    "z-mynstr-ai",
+    "analiseswot"
+   ],
+   "parent": "z-mynstr-ai.analiseswot",
+   "children": [],
+   "updated": "2026-12-11",
+   "bytes": 7204,
+   "tokens": 2059,
+   "sections": [
+    {
+     "anchor": "contexto",
+     "title": "Contexto",
+     "level": 2,
+     "tokens": 61,
+     "summary": "Parte 1 de 3 de SWOT e concorrência: lojinha automática de micro-músicas (Suno). Seções: 0. Achado crítico: a cota de d…"
+    },
+    {
+     "anchor": "0-achado-crítico-a-cota-de-download-da-suno-limita-o-volume",
+     "title": "**0. Achado crítico: a cota de download da Suno limita o volume**",
+     "level": 2,
+     "tokens": 367,
+     "summary": "Desde 03/09/2026, só a faixa baixada por canal oficial dentro da cota pode ser usada comercialmente: 20 downloads/mês n…"
+    },
+    {"anchor": "1-swot", "title": "**1. SWOT**", "level": 2, "tokens": 1488, "summary": ""},
+    {"anchor": "forças", "title": "**Forças**", "level": 3, "tokens": 262, "summary": "Custo marginal baixo por faixa e entrega em minutos (geração na Suno)."},
+    {
+     "anchor": "fraquezas",
+     "title": "**Fraquezas**",
+     "level": 3,
+     "tokens": 523,
+     "summary": "Teto de volume pela cota (60/mês no Premier) — ver §0. Escalar exige mais contas/assinaturas, e burlar limites viola os…"
+    },
+    {
+     "anchor": "oportunidades",
+     "title": "**Oportunidades**",
+     "level": 3,
+     "tokens": 126,
+     "summary": "Demanda comprovada de \"música de presente com o nome da pessoa\" no Brasil, com vários players de IA cobrando R$37,90–R$…"
+    },
+    {
+     "anchor": "ameaças",
+     "title": "**Ameaças**",
+     "level": 3,
+     "tokens": 574,
+     "summary": "Concorrente direto no mesmo preço: SoundSeed vende música personalizada com IA a R$9,99, até R$6,19 em pacote, com demo…"
+    }
+   ]
+  },
+  {
+   "id": "z-mynstr-ai.analiseswot-2",
+   "path": ".docs/analiseSWOT-2.md",
+   "title": "**SWOT e concorrência: lojinha automática de micro-músicas (Suno)** (parte 2)",
+   "summary": "Parte 2 de **SWOT e concorrência: lojinha automática de micro-músicas (Suno)**: **2. Concorrentes**.",
+   "kind": "reference",
+   "status": "stable",
+   "tags": [
+    "z-mynstr-ai",
+    "analiseswot"
+   ],
+   "parent": "z-mynstr-ai.analiseswot",
+   "children": [],
+   "updated": "2026-12-11",
+   "bytes": 8070,
+   "tokens": 2306,
+   "sections": [
+    {"anchor": "contexto", "title": "Contexto", "level": 2, "tokens": 44, "summary": "Parte 2 de 3 de SWOT e concorrência: lojinha automática de micro-músicas (Suno). Seções: 2. Concorrentes."},
+    {"anchor": "2-concorrentes", "title": "**2. Concorrentes**", "level": 2, "tokens": 7, "summary": ""},
+    {
+     "anchor": "21-bancos-de-música-indireto--trilha-de-fundo-não-personalizada",
+     "title": "**2.1 Bancos de música (indireto — trilha de fundo, não personalizada)**",
+     "level": 2,
+     "tokens": 939,
+     "summary": "Player Preço público Posicionamento Fonte"
+    },
+    {
+     "anchor": "22-geradores-de-música-com-ia-substitutos-faça-você-mesmo",
+     "title": "**2.2 Geradores de música com IA (substitutos \"faça você mesmo\")**",
+     "level": 2,
+     "tokens": 1191,
+     "summary": "Player Preço público Direitos / posicionamento Fonte"
+    }
+   ]
+  },
+  {
+   "id": "z-mynstr-ai.analiseswot-3",
+   "path": ".docs/analiseSWOT-3.md",
+   "title": "**SWOT e concorrência: lojinha automática de micro-músicas (Suno)** (parte 3)",
+   "summary": "Parte 3 de **SWOT e concorrência: lojinha automática de micro-músicas (Suno)**: **2.3 Gratuitos royalty-free (substituto para stories)**; **3. R$10 é competitivo? Sugestão de preço**.",
+   "kind": "reference",
+   "status": "stable",
+   "tags": [
+    "z-mynstr-ai",
+    "analiseswot"
+   ],
+   "parent": "z-mynstr-ai.analiseswot",
+   "children": [],
+   "updated": "2026-12-11",
+   "bytes": 7939,
+   "tokens": 2269,
+   "sections": [
+    {
+     "anchor": "contexto",
+     "title": "Contexto",
+     "level": 2,
+     "tokens": 68,
+     "summary": "Parte 3 de 3 de SWOT e concorrência: lojinha automática de micro-músicas (Suno). Seções: 2.3 Gratuitos royalty-free (su…"
+    },
+    {
+     "anchor": "23-gratuitos-royalty-free-substituto-para-stories",
+     "title": "**2.3 Gratuitos royalty-free (substituto para stories)**",
+     "level": 2,
+     "tokens": 373,
+     "summary": "Player Preço Posicionamento Fonte"
+    },
+    {
+     "anchor": "24-música-personalizada-de-presente-concorrência-direta",
+     "title": "**2.4 Música personalizada de presente (concorrência DIRETA)**",
+     "level": 2,
+     "tokens": 1056,
+     "summary": "Player Preço público Posicionamento Fonte"
+    },
+    {
+     "anchor": "3-r10-é-competitivo-sugestão-de-preço",
+     "title": "**3. R$10 é competitivo? Sugestão de preço**",
+     "level": 2,
+     "tokens": 622,
+     "summary": "Atualização de 10/11/2026. O piso do mercado mudou. Hosanna Song (Canção Divina) vende a R$49,90 com prévia cantada grá…"
+    }
+   ]
+  },
+  {
+   "id": "z-mynstr-ai.requisitos",
+   "path": ".docs/requisitos.md",
+   "title": "Requisitos",
+   "summary": "Plataforma de Micro-Músicas com IA Agêntica Documento de requisitos e plano de projeto · v2.1 · 10/11/2026 (BRT) Evolução do documento «Loja de micro-músicas com IA (Suno)».",
+   "kind": "index",
+   "status": "stable",
+   "tags": [
+    "z-mynstr-ai",
+    "requisitos"
+   ],
+   "parent": "z-mynstr-ai",
+   "children": ["z-mynstr-ai.requisitos-1", "z-mynstr-ai.requisitos-2", "z-mynstr-ai.requisitos-3", "z-mynstr-ai.requisitos-4", "z-mynstr-ai.requisitos-5"],
+   "updated": "2026-12-11",
+   "bytes": 1716,
+   "tokens": 491,
+   "sections": [
+    {"anchor": "contexto", "title": "Contexto", "level": 2, "tokens": 182, "summary": "Plataforma de Micro-Músicas com IA Agêntica"},
+    {"anchor": "partes", "title": "Partes", "level": 2, "tokens": 205, "summary": "Parte Quando ler"}
+   ]
+  },
+  {
+   "id": "z-mynstr-ai.requisitos-1",
+   "path": ".docs/requisitos-1.md",
+   "title": "Requisitos (parte 1)",
+   "summary": "Parte 1 de Requisitos: 1. Visão e proposta de valor; 2. Público, produtos e preço; 3. Jornada do cliente.",
+   "kind": "reference",
+   "status": "stable",
+   "tags": [
+    "z-mynstr-ai",
+    "requisitos"
+   ],
+   "parent": "z-mynstr-ai.requisitos",
+   "children": [],
+   "updated": "2026-12-11",
+   "bytes": 6005,
+   "tokens": 1716,
+   "sections": [
+    {
+     "anchor": "contexto",
+     "title": "Contexto",
+     "level": 2,
+     "tokens": 45,
+     "summary": "Parte 1 de 5 de Requisitos. Seções: 1. Visão e proposta de valor; 2. Público, produtos e preço; 3. Jornada do cliente."
+    },
+    {
+     "anchor": "1-visão-e-proposta-de-valor",
+     "title": "1. Visão e proposta de valor",
+     "level": 2,
+     "tokens": 422,
+     "summary": "Visão: uma loja online que vende músicas curtas (1–2 min), personalizadas, com letra e voz em português do Brasil, entr…"
+    },
+    {
+     "anchor": "2-público-produtos-e-preço",
+     "title": "2. Público, produtos e preço",
+     "level": 2,
+     "tokens": 788,
+     "summary": "Públicos iniciais: (1) presentes e datas (aniversário, casamento, formatura, Dia das Mães, declarações); (2) pequenos n…"
+    },
+    {"anchor": "3-jornada-do-cliente", "title": "3. Jornada do cliente", "level": 2, "tokens": 369, "summary": "Descoberta: landing page, Instagram, WhatsApp, indicação."}
+   ]
+  },
+  {
+   "id": "z-mynstr-ai.requisitos-2",
+   "path": ".docs/requisitos-2.md",
+   "title": "Requisitos (parte 2)",
+   "summary": "Parte 2 de Requisitos: 4. Arquitetura agêntica.",
+   "kind": "reference",
+   "status": "stable",
+   "tags": [
+    "z-mynstr-ai",
+    "requisitos"
+   ],
+   "parent": "z-mynstr-ai.requisitos",
+   "children": [],
+   "updated": "2026-12-11",
+   "bytes": 3533,
+   "tokens": 1010,
+   "sections": [
+    {"anchor": "contexto", "title": "Contexto", "level": 2, "tokens": 28, "summary": "Parte 2 de 5 de Requisitos. Seções: 4. Arquitetura agêntica."},
+    {
+     "anchor": "4-arquitetura-agêntica",
+     "title": "4. Arquitetura agêntica",
+     "level": 2,
+     "tokens": 907,
+     "summary": "Princípio: um orquestrador determinístico (máquina de estados) chama agentes especializados com entradas e saídas estru…"
+    }
+   ]
+  },
+  {
+   "id": "z-mynstr-ai.requisitos-3",
+   "path": ".docs/requisitos-3.md",
+   "title": "Requisitos (parte 3)",
+   "summary": "Parte 3 de Requisitos: 5. Requisitos funcionais; 6. Motores de música e roteamento.",
+   "kind": "reference",
+   "status": "stable",
+   "tags": [
+    "z-mynstr-ai",
+    "requisitos"
+   ],
+   "parent": "z-mynstr-ai.requisitos",
+   "children": [],
+   "updated": "2026-12-11",
+   "bytes": 7442,
+   "tokens": 2127,
+   "sections": [
+    {"anchor": "contexto", "title": "Contexto", "level": 2, "tokens": 38, "summary": "Parte 3 de 5 de Requisitos. Seções: 5. Requisitos funcionais; 6. Motores de música e roteamento."},
+    {"anchor": "5-requisitos-funcionais", "title": "5. Requisitos funcionais", "level": 2, "tokens": 1430, "summary": "1 Loja e pedido"},
+    {
+     "anchor": "6-motores-de-música-e-roteamento",
+     "title": "6. Motores de música e roteamento",
+     "level": 2,
+     "tokens": 574,
+     "summary": "Baseado no mapa de 16/10/2026. Os preços e termos mudam com frequência: o sistema deve guardar os dados de cada motor e…"
+    }
+   ]
+  },
+  {
+   "id": "z-mynstr-ai.requisitos-4",
+   "path": ".docs/requisitos-4.md",
+   "title": "Requisitos (parte 4)",
+   "summary": "Parte 4 de Requisitos: 7. Requisitos jurídicos e de compliance; 8. Requisitos não funcionais; 9. Dados e integrações; 10. Operação e métricas.",
+   "kind": "reference",
+   "status": "stable",
+   "tags": [
+    "z-mynstr-ai",
+    "requisitos"
+   ],
+   "parent": "z-mynstr-ai.requisitos",
+   "children": [],
+   "updated": "2026-12-11",
+   "bytes": 7102,
+   "tokens": 2030,
+   "sections": [
+    {
+     "anchor": "contexto",
+     "title": "Contexto",
+     "level": 2,
+     "tokens": 56,
+     "summary": "Parte 4 de 5 de Requisitos. Seções: 7. Requisitos jurídicos e de compliance; 8. Requisitos não funcionais; 9. Dados e i…"
+    },
+    {"anchor": "7-requisitos-jurídicos-e-de-compliance", "title": "7. Requisitos jurídicos e de compliance", "level": 2, "tokens": 1018, "summary": "1 Licença ao cliente"},
+    {
+     "anchor": "8-requisitos-não-funcionais",
+     "title": "8. Requisitos não funcionais",
+     "level": 2,
+     "tokens": 398,
+     "summary": "• Desempenho: resposta do agente em até 5 s; pedido pago iniciado em até 1 min; entrega-alvo de 24 h (MVP) e 2 h (fase…"
+    },
+    {
+     "anchor": "9-dados-e-integrações",
+     "title": "9. Dados e integrações",
+     "level": 2,
+     "tokens": 268,
+     "summary": "Entidades principais: Cliente, Pedido, Produto, Pagamento, Briefing, Letra (versões), Faixa (candidatas), Motor, Plano/…"
+    },
+    {
+     "anchor": "10-operação-e-métricas",
+     "title": "10. Operação e métricas",
+     "level": 2,
+     "tokens": 185,
+     "summary": "Processo diário: o operador revisa a fila de aprovação, ouve as candidatas, aprova ou pede regeneração, trata exceções…"
+    }
+   ]
+  },
+  {
+   "id": "z-mynstr-ai.requisitos-5",
+   "path": ".docs/requisitos-5.md",
+   "title": "Requisitos (parte 5)",
+   "summary": "Parte 5 de Requisitos: 11. Riscos e mitigações; 12. Roadmap; 13. Critérios de aceite do MVP; 14. Decisões abertas e pendências.",
+   "kind": "reference",
+   "status": "stable",
+   "tags": [
+    "z-mynstr-ai",
+    "requisitos"
+   ],
+   "parent": "z-mynstr-ai.requisitos",
+   "children": [],
+   "updated": "2026-12-11",
+   "bytes": 7893,
+   "tokens": 2256,
+   "sections": [
+    {
+     "anchor": "contexto",
+     "title": "Contexto",
+     "level": 2,
+     "tokens": 61,
+     "summary": "Parte 5 de 5 de Requisitos. Seções: 11. Riscos e mitigações; 12. Roadmap; 13. Critérios de aceite do MVP; 14. Decisões…"
+    },
+    {"anchor": "11-riscos-e-mitigações", "title": "11. Riscos e mitigações", "level": 2, "tokens": 679, "summary": "Risco"},
+    {
+     "anchor": "12-roadmap",
+     "title": "12. Roadmap",
+     "level": 2,
+     "tokens": 370,
+     "summary": "Fase 0 — Validação (≈2 semanas): teste cego dos motores; revisão jurídica inicial; landing page e catálogo; teste do fu…"
+    },
+    {
+     "anchor": "13-critérios-de-aceite-do-mvp",
+     "title": "13. Critérios de aceite do MVP",
+     "level": 2,
+     "tokens": 383,
+     "summary": "• Pedido pago inicia o fluxo de geração final sem intervenção; pedido não pago não consome geração além da prévia gratu…"
+    },
+    {
+     "anchor": "14-decisões-abertas-e-pendências",
+     "title": "14. Decisões abertas e pendências",
+     "level": 2,
+     "tokens": 439,
+     "summary": "Escolha do gateway de pagamento e do enquadramento fiscal (MEI, ME, outro) com contador."
+    },
+    {"anchor": "15-próximos-passos-imediatos", "title": "15. Próximos passos imediatos", "level": 2, "tokens": 226, "summary": "Rodar o teste cego com uma letra-padrão de 1 min."}
+   ]
+  },
+  {
+   "id": "z-mynstr-ai.suno-loja-micro-musicas",
+   "path": ".docs/suno-loja-micro-musicas.md",
+   "title": "Loja de micro-músicas com IA (Suno)",
+   "summary": "Documento do projeto, criado em 16/10/2026 (BRT).",
+   "kind": "index",
+   "status": "stable",
+   "tags": [
+    "z-mynstr-ai",
+    "suno",
+    "loja",
+    "micro",
+    "musicas"
+   ],
+   "parent": "z-mynstr-ai",
+   "children": ["z-mynstr-ai.suno-loja-micro-musicas-1", "z-mynstr-ai.suno-loja-micro-musicas-2", "z-mynstr-ai.suno-loja-micro-musicas-3"],
+   "updated": "2026-12-11",
+   "bytes": 856,
+   "tokens": 245,
+   "sections": [
+    {"anchor": "contexto", "title": "Contexto", "level": 2, "tokens": 26, "summary": "Documento do projeto, criado em 16/10/2026 (BRT). Não é parecer jurídico."},
+    {"anchor": "partes", "title": "Partes", "level": 2, "tokens": 130, "summary": "Parte Quando ler"}
+   ]
+  },
+  {
+   "id": "z-mynstr-ai.suno-loja-micro-musicas-1",
+   "path": ".docs/suno-loja-micro-musicas-1.md",
+   "title": "Loja de micro-músicas com IA (Suno) (parte 1)",
+   "summary": "Parte 1 de Loja de micro-músicas com IA (Suno): 1. Resumo jurídico da Suno; 2. Riscos de mau uso e responsabilidade.",
+   "kind": "reference",
+   "status": "stable",
+   "tags": [
+    "z-mynstr-ai",
+    "suno",
+    "loja",
+    "micro",
+    "musicas"
+   ],
+   "parent": "z-mynstr-ai.suno-loja-micro-musicas",
+   "children": [],
+   "updated": "2026-12-11",
+   "bytes": 3061,
+   "tokens": 875,
+   "sections": [
+    {
+     "anchor": "contexto",
+     "title": "Contexto",
+     "level": 2,
+     "tokens": 51,
+     "summary": "Parte 1 de 3 de Loja de micro-músicas com IA (Suno). Seções: 1. Resumo jurídico da Suno; 2. Riscos de mau uso e respons…"
+    },
+    {
+     "anchor": "1-resumo-jurídico-da-suno",
+     "title": "1. Resumo jurídico da Suno",
+     "level": 2,
+     "tokens": 366,
+     "summary": "Titularidade: nos planos Pro e Premier, a Suno cede ao assinante os direitos que ela tiver sobre as faixas. Ela não gar…"
+    },
+    {
+     "anchor": "2-riscos-de-mau-uso-e-responsabilidade",
+     "title": "2. Riscos de mau uso e responsabilidade",
+     "level": 2,
+     "tokens": 336,
+     "summary": "Regra geral: quem responde pelo mau uso é o comprador. O Hil só responde junto se tiver participado, por exemplo se ger…"
+    }
+   ]
+  },
+  {
+   "id": "z-mynstr-ai.suno-loja-micro-musicas-2",
+   "path": ".docs/suno-loja-micro-musicas-2.md",
+   "title": "Loja de micro-músicas com IA (Suno) (parte 2)",
+   "summary": "Parte 2 de Loja de micro-músicas com IA (Suno): 3. Mapa das plataformas de música com IA.",
+   "kind": "reference",
+   "status": "stable",
+   "tags": [
+    "z-mynstr-ai",
+    "suno",
+    "loja",
+    "micro",
+    "musicas"
+   ],
+   "parent": "z-mynstr-ai.suno-loja-micro-musicas",
+   "children": [],
+   "updated": "2026-12-11",
+   "bytes": 7988,
+   "tokens": 2283,
+   "sections": [
+    {"anchor": "contexto", "title": "Contexto", "level": 2, "tokens": 44, "summary": "Parte 2 de 3 de Loja de micro-músicas com IA (Suno). Seções: 3. Mapa das plataformas de música com IA."},
+    {
+     "anchor": "3-mapa-das-plataformas-de-música-com-ia",
+     "title": "3. Mapa das plataformas de música com IA",
+     "level": 2,
+     "tokens": 227,
+     "summary": "_Incorporado de /workspace/suno/plataformas-musica-ia.md em 16/10/2026, a pedido do Hil via Marketing._"
+    },
+    {"anchor": "1-músicas-completas-com-voz-e-letra", "title": "1. Músicas completas com voz e letra", "level": 2, "tokens": 12, "summary": ""},
+    {
+     "anchor": "suno-referência-swot-micromusicasmd",
+     "title": "Suno (referência: swot-micromusicas.md)",
+     "level": 2,
+     "tokens": 196,
+     "summary": "Grátis: ~10 músicas/dia, só uso não comercial [terceiro]. Pro ~US$10/mês com 20 downloads comerciais/mês; Premier ~US$3…"
+    },
+    {
+     "anchor": "udio",
+     "title": "Udio",
+     "level": 2,
+     "tokens": 117,
+     "summary": "Standard US$10 e Pro US$30/mês [terceiro]. Downloads desativados em todos os planos desde out/2025 (acordo com a UMG),…"
+    },
+    {
+     "anchor": "mureka-kunlunskymusic",
+     "title": "Mureka (Kunlun/SkyMusic)",
+     "level": 2,
+     "tokens": 224,
+     "summary": "Grátis: 4 músicas/dia no modelo v7.5, sem download e sem direito comercial, com crédito à Mureka."
+    },
+    {
+     "anchor": "producerai-ex-riffusion-hoje-google-flow-music",
+     "title": "Producer.ai (ex-Riffusion, hoje Google Flow Music)",
+     "level": 2,
+     "tokens": 198,
+     "summary": "Comprada pelo Google em 24/02/2026 e roda o Lyria 3."
+    },
+    {
+     "anchor": "google-lyria-3--35-app-gemini--api",
+     "title": "Google Lyria 3 / 3.5 (app Gemini + API)",
+     "level": 2,
+     "tokens": 242,
+     "summary": "App Gemini, grátis: faixas de 30 s, limite diário não publicado."
+    },
+    {
+     "anchor": "elevenlabs-music-hil-já-tem-o-conector",
+     "title": "ElevenLabs Music (Hil já tem o conector)",
+     "level": 2,
+     "tokens": 312,
+     "summary": "Gasta 900 créditos por minuto, de um pool compartilhado com TTS etc. [oficial]."
+    },
+    {"anchor": "tunee", "title": "Tunee", "level": 2, "tokens": 170, "summary": "Agente que roteia entre Mureka, MiniMax, TemPolor e ACE-Step."},
+    {
+     "anchor": "sonauto-agora-treblo",
+     "title": "Sonauto (agora Treblo)",
+     "level": 2,
+     "tokens": 170,
+     "summary": "App grátis, ilimitado, e os Termos cedem a música a você com uso comercial permitido mesmo no grátis [terceiro, citando…"
+    },
+    {
+     "anchor": "minimax-music",
+     "title": "MiniMax Music",
+     "level": 2,
+     "tokens": 150,
+     "summary": "API paga fechada para novos usuários desde 20/08/2026, e as APIs grátis foram descontinuadas [oficial]. O app MiniMax A…"
+    },
+    {
+     "anchor": "stable-audio-stability",
+     "title": "Stable Audio (Stability)",
+     "level": 2,
+     "tokens": 111,
+     "summary": "Free: 50 créditos/mês, pessoal. Solo: US$12/mês, 660 créditos, comercial [terceiro]."
+    }
+   ]
+  },
+  {
+   "id": "z-mynstr-ai.suno-loja-micro-musicas-3",
+   "path": ".docs/suno-loja-micro-musicas-3.md",
+   "title": "Loja de micro-músicas com IA (Suno) (parte 3)",
+   "summary": "Parte 3 de Loja de micro-músicas com IA (Suno): Open source (rodar local ou via fal.ai).",
+   "kind": "reference",
+   "status": "stable",
+   "tags": [
+    "z-mynstr-ai",
+    "suno",
+    "loja",
+    "micro",
+    "musicas"
+   ],
+   "parent": "z-mynstr-ai.suno-loja-micro-musicas",
+   "children": [],
+   "updated": "2026-12-11",
+   "bytes": 6406,
+   "tokens": 1831,
+   "sections": [
+    {"anchor": "contexto", "title": "Contexto", "level": 2, "tokens": 43, "summary": "Parte 3 de 3 de Loja de micro-músicas com IA (Suno). Seções: Open source (rodar local ou via fal.ai)."},
+    {
+     "anchor": "open-source-rodar-local-ou-via-falai",
+     "title": "Open source (rodar local ou via fal.ai)",
+     "level": 2,
+     "tokens": 274,
+     "summary": "ACE-Step 1.5: licença MIT. O model card diz que dá para usar comercialmente e que foi treinado com dados licenciados ou…"
+    },
+    {
+     "anchor": "outros-apps-de-música-completa",
+     "title": "Outros apps de \"música completa\"",
+     "level": 2,
+     "tokens": 268,
+     "summary": "Boomy: a partir de US$9,99, Pro US$29,99. O comercial só vale no pago. A Boomy fica com o copyright ou faz co-titularid…"
+    },
+    {"anchor": "2-só-instrumental-fundo-versão-sem-voz", "title": "2. Só instrumental (fundo, versão \"sem voz\")", "level": 2, "tokens": 333, "summary": "Mubert:"},
+    {"anchor": "3-roteamento-sugerido", "title": "3. Roteamento sugerido", "level": 2, "tokens": 441, "summary": "Necessidade Rota principal Por quê Fallback"},
+    {
+     "anchor": "4-o-que-assinar-primeiro",
+     "title": "4. O que assinar primeiro",
+     "level": 2,
+     "tokens": 201,
+     "summary": "Mureka Pro (US$10/mês): é o único plano barato com download ilimitado e direito comercial pleno, e resolve o gargalo da…"
+    },
+    {
+     "anchor": "pendências-e-lacunas",
+     "title": "Pendências e lacunas",
+     "level": 2,
+     "tokens": 158,
+     "summary": "Teste de qualidade em pt-BR (mesma letra em Mureka, Lyria, ElevenLabs, Suno, ACE-Step e Treblo): não feito."
+    }
+   ]
+  },
+  {
+   "id": "z-mynstr-ai.video-com-letra",
+   "path": ".docs/video-com-letra.md",
+   "title": "Vídeo com letra: custo, serviços e direitos",
+   "summary": "Pesquisa de 10/11/2026 (BRT).",
+   "kind": "reference",
+   "status": "stable",
+   "tags": [
+    "z-mynstr-ai",
+    "video",
+    "com",
+    "letra"
+   ],
+   "parent": "z-mynstr-ai",
+   "children": [],
+   "updated": "2026-12-11",
+   "bytes": 7017,
+   "tokens": 2005,
+   "sections": [
+    {
+     "anchor": "contexto",
+     "title": "Contexto",
+     "level": 2,
+     "tokens": 152,
+     "summary": "Pesquisa de 10/11/2026 (BRT). Não é parecer jurídico nem contábil. Preços de ferramentas conferidos nas páginas oficiai…"
+    },
+    {
+     "anchor": "1-o-problema-de-margem",
+     "title": "1. O problema de margem",
+     "level": 2,
+     "tokens": 153,
+     "summary": "No catálogo atual, o Presente custa R$49–59 e o Padrão custa R$39. Ou seja: o vídeo com letra e a dedicatória valem R$1…"
+    },
+    {"anchor": "2-rotas-e-custo-por-vídeo", "title": "2. Rotas e custo por vídeo", "level": 2, "tokens": 270, "summary": "Rota Ferramenta Custo fixo Custo por vídeo Quando faz sentido"},
+    {
+     "anchor": "3-rota-recomendada-pipeline-próprio",
+     "title": "3. Rota recomendada: pipeline próprio",
+     "level": 2,
+     "tokens": 274,
+     "summary": "O vídeo com letra é o mesmo problema que a música já resolveu: entrada estruturada, saída determinística. A letra exist…"
+    },
+    {
+     "anchor": "31-desenho-em-quatro-etapas",
+     "title": "3.1 Desenho em quatro etapas",
+     "level": 3,
+     "tokens": 160,
+     "summary": "Alinhamento: WhisperX roda local sobre o MP3 entregue e devolve timestamp por palavra."
+    },
+    {"anchor": "32-formatos-de-saída", "title": "3.2 Formatos de saída", "level": 3, "tokens": 44, "summary": "1080×1920 (9:16) para Reels, Shorts e TikTok."},
+    {"anchor": "4-serviços-com-preços-verificados", "title": "4. Serviços, com preços verificados", "level": 2, "tokens": 172, "summary": "Camada Serviço Preço conferido"},
+    {
+     "anchor": "5-direitos-em-seis-camadas",
+     "title": "5. Direitos em seis camadas",
+     "level": 2,
+     "tokens": 416,
+     "summary": "A música já está resolvida no mapa de motores. As outras cinco camadas são onde o vídeo morde."
+    },
+    {"anchor": "6-preço-e-posicionamento", "title": "6. Preço e posicionamento", "level": 2, "tokens": 160, "summary": "Duas saídas possíveis, e elas não se excluem:"},
+    {
+     "anchor": "7-primeiros-passos",
+     "title": "7. Primeiros passos",
+     "level": 2,
+     "tokens": 127,
+     "summary": "Renderizar um vídeo de 60 s com WhisperX + ffmpeg e medir tempo de máquina e qualidade da sincronização em pt-BR."
+    },
+    {"anchor": "8-método-e-limitações", "title": "8. Método e limitações", "level": 2, "tokens": 124, "summary": "Preços lidos nas páginas oficiais em 10/11/2026, sem conversão cambial."},
+    {"anchor": "fontes", "title": "Fontes", "level": 2, "tokens": 74, "summary": "CapCut: https://www.capcut.com/pt-br/pricing"}
+   ]
+  }
+ ]
+}

@@ -48,7 +48,7 @@ A licença oferecida é de uso perpétuo e não exclusivo, com certificado em PD
 
 A licença é comercial, não apenas pessoal: o cliente pode usar a faixa no próprio negócio. É o principal ponto em que o mercado de presentes não compete — os concorrentes diretos oferecem licença pessoal e retêm o IP.
 
-O vídeo com letra está incluído no Presente. Fora dele, é vendido como add-on de R$19–29 após a compra, porque no formato atual o vídeo custa mais para produzir do que a diferença de preço do Presente ([video-com-letra.md](video-com-letra.md)).
+O vídeo com letra está incluído no Presente. Fora dele, é vendido como add-on de R$19–29 após a compra, porque no formato atual o vídeo custa mais para produzir do que a diferença de preço do Presente ([video-com-letra.md](.docs/video-com-letra.md)).
 
 ## Como funciona
 
@@ -82,18 +82,19 @@ O sistema está na fase de documentação e validação (Fase 0). Este repositó
 
 ## Documentos
 
-- [requisitos.md](requisitos.md) — visão, jornada, agentes, requisitos, motores, compliance, operação e roadmap (v2.0).
-- [analiseSWOT.md](analiseSWOT.md) — forças, fraquezas, oportunidades, ameaças e concorrentes.
-- [suno-loja-micro-musicas.md](suno-loja-micro-musicas.md) — resumo de direitos, riscos de mau uso e mapa de plataformas de música com IA.
-- [analise-concorrente-hosannasong.md](analise-concorrente-hosannasong.md) — análise do concorrente direto Hosanna Song, com verificação de legitimidade, preços, funil, termos e implicações para o produto.
-- [video-com-letra.md](video-com-letra.md) — custo por rota de produção, serviços, pipeline próprio e as seis camadas de direitos do vídeo com letra.
+- [requisitos.md](.docs/requisitos.md) — visão, jornada, agentes, requisitos, motores, compliance, operação e roadmap (v2.0).
+- [analiseSWOT.md](.docs/analiseSWOT.md) — forças, fraquezas, oportunidades, ameaças e concorrentes.
+- [suno-loja-micro-musicas.md](.docs/suno-loja-micro-musicas.md) — resumo de direitos, riscos de mau uso e mapa de plataformas de música com IA.
+- [analise-concorrente-hosannasong.md](.docs/analise-concorrente-hosannasong.md) — análise do concorrente direto Hosanna Song, com verificação de legitimidade, preços, funil, termos e implicações para o produto.
+- [video-com-letra.md](.docs/video-com-letra.md) — custo por rota de produção, serviços, pipeline próprio e as seis camadas de direitos do vídeo com letra.
 
 
 
 ## Pendências
 
-Marca, domínio, gateway de pagamento, enquadramento fiscal, motor principal, canal de atendimento e as demais decisões em aberto estão na seção 14 de [requisitos.md](requisitos.md).
+Marca, domínio, gateway de pagamento, enquadramento fiscal, motor principal, canal de atendimento e as demais decisões em aberto estão na seção 14 de [requisitos.md](.docs/requisitos.md).
 
 ## Aviso
 
 Este material não é parecer jurídico nem contábil. Itens que dependem de advogado, contador ou dos termos vigentes dos fornecedores estão marcados nos documentos de origem.
+Os documentos ficam em `.docs/` e são lidos por níveis com o `zk`: comece pelo [mapa](.docs/INDEX.md) ou rode `python3 zk find --q "termo"`.

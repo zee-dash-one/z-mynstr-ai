@@ -1,4 +1,17 @@
+---
+id: z-mynstr-ai.video-com-letra
+title: "Vídeo com letra: custo, serviços e direitos"
+summary: "Pesquisa de 10/11/2026 (BRT)."
+kind: reference
+tags: [z-mynstr-ai, video, com, letra]
+status: stable
+updated: 2026-12-11
+parent: z-mynstr-ai
+---
+
 # Vídeo com letra: custo, serviços e direitos
+
+## Contexto
 
 Pesquisa de 10/11/2026 (BRT). Não é parecer jurídico nem contábil. Preços de ferramentas conferidos nas páginas oficiais nesta data; valores em dólar não foram convertidos, conforme o padrão dos outros documentos. Estimativas de mão de obra em real.
 
